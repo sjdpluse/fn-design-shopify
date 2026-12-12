@@ -1,0 +1,5 @@
+/** <FontResolver>.init **/
+
+troikaDefine(
+function init(n,e,t){return n(e,t())}
+)

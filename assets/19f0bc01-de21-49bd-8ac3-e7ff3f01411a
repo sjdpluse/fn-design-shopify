@@ -1,0 +1,5 @@
+/** <Typr Font Parser>.init **/
+
+troikaDefine(
+function init(n,e,t){const r=n(),i=e();return t(r,i)}
+)
